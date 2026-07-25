@@ -1,0 +1,4 @@
+enum PlaybackState {
+  stopped,
+  playing,
+}
